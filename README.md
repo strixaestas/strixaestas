@@ -1,6 +1,6 @@
 # Maciej Piskorski
 
-I am an software, data and AI architect with 23 years of experience in technology strategy, delivery and engineering. In
+I am a software, data and AI architect with 23 years of experience in technology strategy, delivery and engineering. In
 recent years I worked as an enterprise architect at Accenture.
 
 In my spare time, I run the Polish foundation
